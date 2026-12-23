@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftChartNETBin Condition="'$(SftChartNETBin)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftChart NET 3.0\Bin</SftChartNETBin>
+  </PropertyGroup>
+</Project>
